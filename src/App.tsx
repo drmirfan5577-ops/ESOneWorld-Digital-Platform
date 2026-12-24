@@ -10,6 +10,7 @@ import Android from "./pages/android/page.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import { useServiceWorker } from "@/hooks/use-service-worker.ts";
 import AIAssistant from "./components/AIAssistant.tsx";
+import AdminDarkRoom from "./pages/admin/AdminDarkRoom.tsx";
 
 export default function App() {
   useServiceWorker();
@@ -24,9 +25,9 @@ export default function App() {
           <Route path="/templates" element={<Templates />} />
           <Route path="/android" element={<Android />} />
           <Route path="/auth/callback" element={<AuthCallback />} />
+          <Route path="/admin/dark-room" element={<AdminDarkRoom />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
-        {/* AI Appify Partner — all 5 models, visible on every page */}
         <AIAssistant />
       </BrowserRouter>
     </DefaultProviders>
